@@ -289,6 +289,7 @@ golden1.com##.site-status-fixed
 imgur.com##.BottomRecirc
 imgur.com##.Gallery-Sidebar
 map.coveragemap.com##div#root div[data-testid*='ad-banner']
+tailscale.com##div.caption-new:has(.react-share__ShareButton)
 themezzoapts.com###browser-warning-popup
 tunein.com###outstream-video-ad-right-side-house-ads
 www.bestphoneplans.net##body > div.fixed[aria-label*='Promotion']
@@ -337,6 +338,7 @@ www.vox.com##.l-article-body-segment.l-segment.l-sidebar-fixed > .l-col__sidebar
 9to5mac.com##h3.wp-block-heading
 9to5mac.com##ul.wp-block-list
 appleinsider.com##div.sbr-spotlight
+arstechnica.com##.comments-container
 arstechnica.com##.site-footer
 arstechnica.com##.xrail
 arstechnica.com###action_button_container
