@@ -105,6 +105,7 @@ gemini.google.com##.get-app-banner
 gemini.google.com##.speech-dictation-mic-button
 gemini.google.com##g1-dynamic-upsell-button
 gemini.google.com##input-container sign-in-nudge
+gemini.google.com##upsell-button
 google.com##:matches-path(/maps)div[jsaction*="promotion"]
 maps.google.com##div[jsaction*="promotion"]
 voice.google.com##gv-base-product-controls a[aria-label*='Upgrade']
@@ -299,6 +300,7 @@ www.britannica.com##.banner-links.container
 www.britannica.com##.marketing-content
 www.britannica.com##.tlr-related-quizzes
 www.britannica.com##div:has(>div.hermes-cta-paywall-overlay)
+www.duckdns.org##.site-footer
 www.ibm.com##div.experiencefragment:has(.cmp-experiencefragment)
 www.plexopedia.com##.bba.bottom-image
 www.psychologytoday.com##.layout-content-right-rail
@@ -346,6 +348,8 @@ arstechnica.com###article-footer-wrap
 arstechnica.com##div.mx-auto:has(.component-most-read)
 lwn.net##.ad
 techcrunch.com##.is-vertical
+tmo.report###userisblocking
+tmo.report##div>:has(>[href*="patreon.com"])
 vacuumwars.com##.sticky-price-container
 www.404media.co##.comments__container
 www.404media.co##.kg-callout-card

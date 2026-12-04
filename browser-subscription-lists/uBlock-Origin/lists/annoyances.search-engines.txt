@@ -24,7 +24,7 @@ duckduckgo.com##.ddg-extension-hide, .footer, .header--aside__item--hidden-lg, .
 duckduckgo.com##div.header-wrap div#react-duckbar nav li:has(a[href*='=news'])
 ! --- DuckDuckGo Search Modules & Widgets ---
 duckduckgo.com##.react-results--main li[data-layout='news']
-duckduckgo.com##div[data-layout='maps_places']
+duckduckgo.com##[data-layout='maps_places']
 duckduckgo.com##li[data-layout='related_searches'] div:has(span[data-testid='feedback-prompt'])
 duckduckgo.com##ol.react-results--sidebar:has(div[data-testid='autoads-carousel-module-items'])
 
