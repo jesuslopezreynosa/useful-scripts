@@ -7,9 +7,10 @@ search.brave.com###llm-container
 search.brave.com##.snippet:has(.llm-output-wrapper)
 search.brave.com##.suggestion:has(.entity:has-text(/Answer with AI/i))
 ! --- Search Result Modules ---
-search.brave.com###results .snippet:has(.carousel-container)
 search.brave.com##.example-searches
 search.brave.com###info-banners:has(.goggles-info-banner)
+search.brave.com###results .snippet:has(.carousel-container)
+search.brave.com###search-elsewhere
 ! --- UI Elements & Tabs ---
 search.brave.com###searchbar-home .download-button
 search.brave.com###primary-tabs li:has([href*='/googles'], [href*='/news'])
@@ -31,8 +32,9 @@ duckduckgo.com##ol.react-results--sidebar:has(div[data-testid='autoads-carousel-
 !! Ecosia !!
 ! --- Cards & Notices ---
 www.ecosia.org##.binary-feedback, .chat-card, .footer-card, .notice-card
-www.ecosia.org##.web__sidebar.sidebar .sidebar-card
+www.ecosia.org##.install-modal.modal
 www.ecosia.org##.meta-results section[data-test-id='ad-block-notice']
+www.ecosia.org##.web__sidebar.sidebar .sidebar-card
 ! --- Header & Navigation ---
 www.ecosia.org##.main-header .banner, .main-header__notifications.notifications
 www.ecosia.org##li.search-navigation__item:has-text(AI Chat)

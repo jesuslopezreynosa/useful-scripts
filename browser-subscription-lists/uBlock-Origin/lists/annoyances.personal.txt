@@ -290,6 +290,7 @@ golden1.com##.site-status-fixed
 imgur.com##.BottomRecirc
 imgur.com##.Gallery-Sidebar
 map.coveragemap.com##div#root div[data-testid*='ad-banner']
+sacjobs.com##[data-sj-a-service]
 tailscale.com##div.caption-new:has(.react-share__ShareButton)
 themezzoapts.com###browser-warning-popup
 tunein.com###outstream-video-ad-right-side-house-ads
