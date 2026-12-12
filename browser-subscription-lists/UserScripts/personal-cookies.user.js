@@ -28,7 +28,10 @@
     if (host.includes('brave.com')) {
         const brDom = "; domain=.brave.com" + common;
         document.cookie = "codellm=0" + brDom;
+        document.cookie = "cookie_test=1" + brDom;
+        document.cookie = "goggles_discard=foxnews.com|foxnation.com|radio.foxnews.com|foxbusiness.com|quora.com|tiktok.com|yahoo.com|answers.com|bbb.org|klarna.com|sourceforge.net|sky.com|nypost.com|huffpost.com|metro.co.uk|dailymail.co.uk|tmz.com|rt.com|cjr.org|prageru.com|reason.com|theblaze.com|thedailybeast.com|perezhilton.com|ew.com|news.google.com|go.com|msn.com|cnn.com|usnews.com|newsmax.com|newsmax.org|eonline.com|usatoday.com|bbc.com|x.com|x.ai|grok.com|twitter.com|facebook.com|fb.com|meta.com|truthsocial.com|pinterest.com|news.yahoo.com|aol.com|bing.com|cnbc.com|msnbc.com|nbcwashington.com" + brDom;
         document.cookie = "summarizer=0" + brDom;
+        safeSetLocalStorage('app.usageMetricsOptOut', 'true');
     }
 
     if (host.includes('britannica.com')) {
@@ -63,9 +66,13 @@
 
     if (host.includes('ecosia.org')) {
         const ecDom = "; domain=.ecosia.org" + common;
-        document.cookie = "ECAB=6" + ecDom;
-        document.cookie = "ECAIO=false" + ecDom;
+        document.cookie = "ECAIOF=never" + ecDom;
+        document.cookie = "ECFG=a=0:l=en:mc=en-us:tu=auto:wu=auto" + ecDom;
+        document.cookie = "ECNOAI=true" + ecDom;
         document.cookie = "ECPP=GOOGLE" + ecDom;
+        document.cookie = "ECRAIS=true" + ecDom;
+        document.cookie = "ECRC=nnoonnnnn" + ecDom;
+        safeSetLocalStorage('noAi', 'true');
     }
 
     if (host.includes('startpage.com')) {
@@ -81,9 +88,9 @@
     }
 
     if (host.includes('reddit.com')) {
-        const ebDom = '; domain=.reddit.com' + common;
+        // const ebDom = '; domain=.reddit.com' + common;
         // document.cookie = 'redesign_optout=true' + ebDom;
-        document.cookie = 'over18=1' + ebDom;
+        // document.cookie = 'over18=1' + ebDom;
     }
 
     if (host.includes('wikipedia.org')) {
