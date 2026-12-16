@@ -12,8 +12,11 @@ killall WindowManager
 # Disable creating .DS_Store on Network Volumes
 defaults write com.apple.desktopservices DSDontWriteNetworkStores -bool true
 
+# Disable creating .DS_Store on External Drives
+defaults write com.apple.desktopservices DSDontWriteUSBStores -bool true
+
 # Disable lock on Touch ID press
-defaults write com.apple.loginwindow DisableScreenLockImmediate -bool true
+# defaults write com.apple.loginwindow DisableScreenLockImmediate -bool true
 
 # Apple Mail - Copy email address only, not including contact name
 defaults write com.apple.mail AddressesIncludeNameOnPasteboard -bool false
