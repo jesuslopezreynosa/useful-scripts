@@ -1,0 +1,115 @@
+! Title: JLR - Domain Categories (uBOL Compatible)
+! Expires: 1 day
+
+! Low-quality AI
+||ai.com^
+||ai.google.com^$third-party
+||api.openai.com^
+||copilot.microsoft.com^$third-party
+||gemini.google.com^$third-party
+||githubcopilot.com^
+||google.com/ai^
+||grok.x.com^
+||meta.ai^
+||openai.azure.com^
+||openai.com.cdn.cloudflare.net^
+||production-openaicom-storage.azureedge.net^
+||www.google.com/async/folsrch$xhr,domain=www.google.*
+||x.ai^
+
+! Malicious
+||mcafee.com^
+||mcafeeassets.com^
+||vk.com^
+||vk.ru^
+||yandex.com^
+||yandex.ru^
+
+! Misinformation / Disinformation
+||grokipedia.com^
+
+! Prejudice (i.e. Homophobia, Xenophobia, Transphobia, Racism)
+||dhh.dk^
+||floatplane.com/channel/JeffGeerling/$document
+||github.com/BryanLunduke/$document
+||github.com/dhh/$document
+||github.com/geerlingguy/$document
+||jeffgeerling.com^
+||linkedin.com/in/bryanlunduke/$document
+||linkedin.com/in/jeff-geerling-086bb2a/$document
+||lunduke.com^
+||lunduke.locals.com^
+||lunduke.substack.com^
+||thingiverse.com/geerlingguy$document
+
+! Prejudice Sympathizers
+||buildwithparallel.com^
+||digitalocean.com^
+||github.com/omacom/$document
+||mypillow.com^
+||omarchy.org^
+||uline.com^
+||wwe.com^
+
+! Privacy
+||tiktok.com^$third-party
+
+! Problematic
+||stallman.org^
+
+! Security (Social login)
+||accounts.google.com/gsi^$third-party
+||connect.facebook.net^$third-party
+
+! Site-specific rules
+||exoclick.com^$third-party,domain=sniffies.com
+||googletagmanager.com^$third-party,domain=sniffies.com
+||rtmark.net^$third-party,domain=sniffies.com
+||sentry.io^$third-party,domain=sniffies.com
+||trafficjunky.com^$third-party,domain=sniffies.com
+||trafficjunky.net^$third-party,domain=sniffies.com
+||tsyndicate.com^$third-party,domain=sniffies.com
+
+! TLDs
+||biz^
+||bot^
+||cf^
+||cn^
+||ga^
+||gop^
+||gov.by^
+||gov.cn^
+||gov.in^
+||gov.ru^
+||gq^
+||how^
+||icu^
+||media^
+||mil.by^
+||mil.cn^
+||mil.in^
+||mil.ru^
+||ml^
+||mov^
+||news^
+||onion^
+||republican^
+||ru^
+||store^
+||tk^
+||work^
+||zip^
+
+! Exclude from TLD Rules
+@@||frame.work^
+
+! Twitter
+||t.co^
+||tweetdeck.com^
+||twimg.com^
+||twitter.com.cdn.cloudflare.net^
+||twitter.com^
+||twitter.map.fastly.net^
+||x.com.cdn.cloudflare.net^
+||x.com^
+||x.map.fastly.net^

@@ -12,8 +12,9 @@ search.brave.com###info-banners:has(.goggles-info-banner)
 search.brave.com###results .snippet:has(.carousel-container)
 search.brave.com###search-elsewhere
 ! --- UI Elements & Tabs ---
-search.brave.com###searchbar-home .download-button
+search.brave.com###mixed-main .snippet:has(.video-cluster-grid)
 search.brave.com###primary-tabs li:has([href*='/googles'], [href*='/news'])
+search.brave.com###searchbar-home .download-button
 
 !! DuckDuckGo !!
 ! --- Duck.ai UI & Sidebar ---

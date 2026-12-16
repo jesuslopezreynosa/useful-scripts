@@ -87,11 +87,11 @@
         document.cookie = "hti=0" + qwDom;
     }
 
-    if (host.includes('reddit.com')) {
-        // const ebDom = '; domain=.reddit.com' + common;
-        // document.cookie = 'redesign_optout=true' + ebDom;
-        // document.cookie = 'over18=1' + ebDom;
-    }
+    // if (host.includes('reddit.com')) {
+    //     // const ebDom = '; domain=.reddit.com' + common;
+    //     // document.cookie = 'redesign_optout=true' + ebDom;
+    //     // document.cookie = 'over18=1' + ebDom;
+    // }
 
     if (host.includes('wikipedia.org')) {
         const wkDom = "; domain=.wikipedia.org" + common;

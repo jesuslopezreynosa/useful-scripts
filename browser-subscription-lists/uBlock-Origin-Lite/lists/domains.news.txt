@@ -1,0 +1,12 @@
+! Title: JLR - News Sites (uBOL Compatible)
+! Expires: 7 day
+
+||msn.com^
+||bing.com/news*
+||homepage.aol.com^
+||msn.us^
+||news.google.com^
+||news.yahoo.com^
+||www.aol.ca^
+||www.aol.com^
+||you.com^

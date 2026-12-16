@@ -1,0 +1,8 @@
+! uBlock Origin / ABP / wBlock Lists
+https://cdn.jsdelivr.net/gh/jesuslopezreynosa/useful-scripts@refs/heads/main/browser-subscription-lists/uBlock-Origin-Lite/lists/all.txt
+https://cdn.jsdelivr.net/gh/jesuslopezreynosa/useful-scripts@refs/heads/main/browser-subscription-lists/uBlock-Origin-Lite/lists/annoyances.personal.txt
+https://cdn.jsdelivr.net/gh/jesuslopezreynosa/useful-scripts@refs/heads/main/browser-subscription-lists/uBlock-Origin-Lite/lists/annoyances.search-engines.txt
+https://cdn.jsdelivr.net/gh/jesuslopezreynosa/useful-scripts@refs/heads/main/browser-subscription-lists/uBlock-Origin-Lite/lists/annoyances.social-media.txt
+https://cdn.jsdelivr.net/gh/jesuslopezreynosa/useful-scripts@refs/heads/main/browser-subscription-lists/uBlock-Origin-Lite/lists/bypass.domains.txt
+https://cdn.jsdelivr.net/gh/jesuslopezreynosa/useful-scripts@refs/heads/main/browser-subscription-lists/uBlock-Origin-Lite/lists/domains.news.txt
+https://cdn.jsdelivr.net/gh/jesuslopezreynosa/useful-scripts@refs/heads/main/browser-subscription-lists/uBlock-Origin-Lite/lists/domains.categories.txt

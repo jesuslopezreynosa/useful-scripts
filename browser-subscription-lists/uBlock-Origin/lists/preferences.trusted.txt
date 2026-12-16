@@ -38,11 +38,11 @@ www.ecosia.org##+js(trusted-set-cookie, ECRAIS, true)
 www.ecosia.org##+js(trusted-set-cookie, ECRC, nnoonnnnn)
 www.ecosia.org##+js(trusted-set-local-storage-item, noAi, true)
 
+startpage.com##+js(trusted-set-cookie, preferences, connect_to_serverEEEdefaultN1Ndate_timeEEEusN1Ndisable_family_filterEEEmoderateN1Ndisable_open_in_new_windowEEE0N1Nenable_post_methodEEE1N1Nenable_proxy_safety_suggestEEE1N1Nenable_stay_controlEEE0N1Ninstant_answersEEE0N1Nlang_homepageEEEs/device/enN1NlanguageEEEenglishN1Nlanguage_uiEEEenglishN1Nnum_of_resultsEEE10N1Nsearch_results_regionEEEallN1NsuggestionsEEE1N1Ntrending_searchesEEE0N1Nwt_unitEEEfahrenheit)
+
 www.qwant.com##+js(trusted-set-cookie, hc, 0)
 www.qwant.com##+js(trusted-set-cookie, hide_push_extension_notification, true)
 www.qwant.com##+js(trusted-set-cookie, hti, 0)
-
-startpage.com##+js(trusted-set-cookie, preferences, connect_to_serverEEEdefaultN1Ndate_timeEEEusN1Ndisable_family_filterEEEmoderateN1Ndisable_open_in_new_windowEEE0N1Nenable_post_methodEEE1N1Nenable_proxy_safety_suggestEEE1N1Nenable_stay_controlEEE0N1Ninstant_answersEEE0N1Nlang_homepageEEEs/device/enN1NlanguageEEEenglishN1Nlanguage_uiEEEenglishN1Nnum_of_resultsEEE10N1Nsearch_results_regionEEEallN1NsuggestionsEEE1N1Ntrending_searchesEEE0N1Nwt_unitEEEfahrenheit)
 
 ! Encyclopædia Britannica
 www.britannica.com##+js(trusted-set-cookie, usprivacy, 1YYY)

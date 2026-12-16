@@ -1,0 +1,9 @@
+! Title: JLR - All Filter Lists (uBOL Compatible)
+! Expires: 1 day
+
+!#include annoyances.personal.txt
+!#include annoyances.search-engines.txt
+!#include annoyances.social-media.txt
+!#include bypass.domains.txt
+!#include domains.categories.txt
+!#include domains.news.txt

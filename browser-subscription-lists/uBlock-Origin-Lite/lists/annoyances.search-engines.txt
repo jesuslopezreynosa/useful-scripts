@@ -1,0 +1,93 @@
+! Title: JLR - Search Engine Annoyances (uBOL Compatible)
+! Expires: 1 day
+
+!! Brave Search !!
+! --- AI Features & Summaries ---
+search.brave.com###llm-container
+search.brave.com##.snippet:has(.llm-output-wrapper)
+! Unsupported in uBOL (:has-text): search.brave.com##.suggestion:has(.entity:has-text(/Answer with AI/i))
+! --- Search Result Modules ---
+search.brave.com##.example-searches
+search.brave.com###info-banners:has(.goggles-info-banner)
+search.brave.com###results .snippet:has(.carousel-container)
+search.brave.com###search-elsewhere
+! --- UI Elements & Tabs ---
+search.brave.com###mixed-main .snippet:has(.video-cluster-grid)
+search.brave.com###primary-tabs li:has([href*='/googles'], [href*='/news'])
+search.brave.com###searchbar-home .download-button
+
+!! DuckDuckGo !!
+! --- Duck.ai UI & Sidebar ---
+duck.ai##section[data-testid='duckai-sidebar'] button[label='Upgrade']
+duck.ai##section[data-testid='duckai-sidebar'] span:has(a[href*='duckduckgo.com/about'])
+duckduckgo.com##[data-testid='floating-feedback-prompt']
+! --- DuckDuckGo Header, Footer & Promos ---
+duckduckgo.com##.ddg-extension-hide, .footer, .header--aside__item--hidden-lg, .js-module--news, .js-text-promo, div[data-testid='serp-popover-promo']
+duckduckgo.com##div.header-wrap div#react-duckbar nav li:has(a[href*='=news'])
+! --- DuckDuckGo Search Modules & Widgets ---
+duckduckgo.com##.react-results--main li[data-layout='news']
+duckduckgo.com##[data-layout='maps_places']
+duckduckgo.com##li[data-layout='related_searches'] div:has(span[data-testid='feedback-prompt'])
+duckduckgo.com##ol.react-results--sidebar:has(div[data-testid='autoads-carousel-module-items'])
+
+!! Ecosia !!
+! --- Cards & Notices ---
+www.ecosia.org##.binary-feedback, .chat-card, .footer-card, .notice-card
+www.ecosia.org##.install-modal.modal
+www.ecosia.org##.meta-results section[data-test-id='ad-block-notice']
+www.ecosia.org##.web__sidebar.sidebar .sidebar-card
+! --- Header & Navigation ---
+www.ecosia.org##.main-header .banner, .main-header__notifications.notifications
+! Unsupported in uBOL (:has-text): www.ecosia.org##li.search-navigation__item:has-text(AI Chat)
+www.ecosia.org##.sign-up-button.button
+! --- Widgets, Counters & Icons ---
+www.ecosia.org##.icon--icon-seed, .menu-button-impact-counter__counter
+www.ecosia.org##.related-queries__sidebar
+! --- Footer Elements ---
+www.ecosia.org##.main-footer__menu-social, .main-footer-visual__content
+
+!! Google !!
+! --- Network / URL Transformation ---
+! Unsupported in uBOL ($addparam): ||google.com/search?$addparam=udm=14
+! --- Navigation, Tabs & Header Elements ---
+google.*##div[role="navigation"] div[role="list"] > div[role="listitem"]:has(a[href^="/search"][href*="&udm=50"])
+! Unsupported in uBOL (:matches-path / :has-text): www.google.com##:matches-path(/search)div[role="navigation"] div[role="listitem"]:has(span:has-text(AI Mode))
+! Unsupported in uBOL (:has-text): www.google.com##div.main div#cnt div[role="navigation"] div[role="list"] div[role="listitem"]:has(span:has-text(News))
+! Unsupported in uBOL (:matches-path): www.google.com##:matches-path(/search)form[action="/search"] div:has(> button[role="link"])
+! --- Ads, Widgets & Promos ---
+! Unsupported in uBOL (:matches-path): www.google.com##:matches-path(/search)div#search div#tads
+www.google.com##div#bottomads
+www.google.com##[src*="ogs.google.com/widget"]
+www.google.com##div:has(div[aria-labelledby="promo_label_id"])
+www.google.com##promo-middle-slot
+! --- AI Overviews & Trending ---
+! Unsupported in uBOL (:matches-path / :has-text): www.google.com##:matches-path(/search)div#rcnt div:has(h1:has-text(AI Overview))
+! Unsupported in uBOL (:has-text): www.google.com##:matches-path(/search)div[role="presentation"]:has(div[role="presentation"]:has-text(Trending searches))
+! --- News & Social Media Sections ---
+! Unsupported in uBOL (:matches-path / :has-text): www.google.com##:matches-path(/search)g-section-with-header:has(span:has-text(Local news))
+! Unsupported in uBOL (:matches-path / :has-text): www.google.com##:matches-path(/search)div:has(> a[href*="/search?"]:has(span:has-text(More news)))
+! Unsupported in uBOL (:matches-path / :has-text): www.google.com##:matches-path(/search)div[data-rpos]:has(div > span:has-text(/Top stories/i))
+www.google.com##div#rcnt div#rhs div div[role="presentation"] div:has(> g-link:has(a[href*="twitter.com"]))
+! --- Search Result Features (Forums, Videos, etc.) ---
+! Unsupported in uBOL (:has-text): www.google.com##div#search div#rso > div:has(div:has-text(Discussions and forums))
+www.google.com##div#search div#rso > div:has(g-section-with-header > div:has-text(What people are saying))
+! Unsupported in uBOL (:has-text): www.google.com##div#search div#rso > div:has(span:has-text(Short videos))
+! Unsupported in uBOL (:has-text): www.google.com##div>:has(>div[data-ub-result='1']>:has(div>:has(>span:has-text(Facebook))))
+! Unsupported in uBOL (:has-text): www.google.com##div>:has(>div[data-ub-result='1']>:has(div>:has(>span:has-text(Instagram))))
+! Unsupported in uBOL (:has-text): www.google.com##div>:has(>div[data-ub-result='1']>:has(div>:has(>span:has-text(LinkedIn))))
+! Unsupported in uBOL (:has-text): www.google.com##div>:has(>div[data-ub-result='1']>:has(div>:has(>span:has-text(on X))))
+! Unsupported in uBOL (:has-text): www.google.com##div>:has(>div[data-ub-result='1']>:has(div>:has(>span:has-text(Quora))))
+! Unsupported in uBOL (:has-text): www.google.com##div>:has(>div[data-ub-result='1']>:has(div>:has(>span:has-text(TikTok))))
+! --- Page Footer & Miscellaneous ---
+www.google.com###botstuff div#bres
+www.google.com##div[role="contentinfo"]
+
+! Startpage
+www.startpage.com##.ad-free-promo-card
+www.startpage.com##.go-ad-free-button
+
+! Qwant
+www.qwant.com##div[data-testid='sectionVideos']
+www.qwant.com##div#root nav:has(a[data-testid="button-open-drawer"])
+www.qwant.com##main a[data-testid="newsNavItem"]
+www.qwant.com##main div[data-testid="Ribbon"]

@@ -283,6 +283,7 @@ www.webmd.com##.dfp-native.top-picks
 www.webmd.com##.main-container-3.main-container
 
 ! Misc
+blog.qualys.com##.q-block__cta-wrapper
 crdroid.net##.show.crblocker-wrapper
 eos.com##.auth-modal.modal
 everymac.com##body div:has(div.prompt-bg)
