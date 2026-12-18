@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+    <dict>
+        <key>PayloadContent</key>
+        <array>
+            <!-- Limit Telemetry -->
+            <dict>
+                <key>PayloadType</key>
+                <string>com.apple.SubmitDiagInfo</string>
+                <key>PayloadVersion</key>
+                <integer>1</integer>
+                <key>PayloadIdentifier</key>
+                <string>com.github.jesuslopezreynosa.macos.hardening.telemetry</string>
+                <key>PayloadUUID</key>
+                <string>6EC0D8CA-41A7-4E75-AB6B-BE06A344BC8E</string>
+                <key>AutoSubmit</key>
+                <false />
+            </dict>
+
+            <!-- Disable News and Tips Apps via Application Restrictions -->
+            <dict>
+                <key>PayloadType</key>
+                <string>com.apple.applicationaccess.new</string>
+                <key>PayloadVersion</key>
+                <integer>1</integer>
+                <key>PayloadIdentifier</key>
+                <string>com.github.jesuslopezreynosa.macos.hardening.appblock</string>
+                <key>PayloadUUID</key>
+                <string>142ED9A6-E110-4973-8214-16D7007136E7</string>
+                <key>familyControlsEnabled</key>
+                <true />
+                <key>pathBlackList</key>
+                <array>
+                    <string>/System/Applications/News.app</string>
+                    <string>/System/Applications/Tips.app</string>
+                </array>
+            </dict>
+
+            <!-- Disable ChatGPT Extension for Siri -->
+            <dict>
+                <key>PayloadType</key>
+                <string>com.apple.applicationaccess</string>
+                <key>PayloadVersion</key>
+                <integer>1</integer>
+                <key>PayloadIdentifier</key>
+                <string>com.example.hardening.intelligence</string>
+                <key>PayloadUUID</key>
+                <string>7BC954FB-814F-4228-A340-07100062AFAE</string>
+                <key>allowChatGPT</key>
+                <false />
+            </dict>
+
+            <!-- Disable .DS_Store on Network Drives (Potentially not working on modern macOS) -->
+            <!-- <dict>
+                <key>PayloadType</key>
+                <string>com.apple.desktopservices</string>
+                <key>PayloadVersion</key>
+                <integer>1</integer>
+                <key>PayloadIdentifier</key>
+                <string>com.github.jesuslopezreynosa.macos.hardening.dsstore</string>
+                <key>PayloadUUID</key>
+                <string>7C3348D4-CBF5-4BE5-AA4C-930C90B26B46</string>
+                <key>DSDontWriteNetworkStores</key>
+                <true />
+            </dict> -->
+
+            <!-- Enable Firewall (Device profile only) -->
+            <!-- <dict>
+                <key>PayloadType</key>
+                <string>com.apple.security.firewall</string>
+                <key>PayloadVersion</key>
+                <integer>1</integer>
+                <key>PayloadIdentifier</key>
+                <string>com.github.jesuslopezreynosa.macos.hardening.firewall</string>
+                <key>PayloadUUID</key>
+                <string>056D3B7C-AFB0-46C0-BC92-092A8F0AA8AE</string>
+                <key>EnableFirewall</key>
+                <true />
+            </dict> -->
+        </array>
+        <key>PayloadDisplayName</key>
+        <string>macOS Hardening (Base)</string>
+        <key>PayloadIdentifier</key>
+        <string>com.github.jesuslopezreynosa.macos.hardening</string>
+        <key>PayloadRemovalDisallowed</key>
+        <false />
+        <key>PayloadType</key>
+        <string>Configuration</string>
+        <key>PayloadUUID</key>
+        <string>97C3B8DF-20F1-4FD4-938F-0C48B951B093</string>
+        <key>PayloadVersion</key>
+        <integer>1</integer>
+    </dict>
+</plist>
