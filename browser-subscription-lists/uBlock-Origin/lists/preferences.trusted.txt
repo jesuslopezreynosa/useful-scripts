@@ -38,6 +38,9 @@ www.ecosia.org##+js(trusted-set-cookie, ECRAIS, true)
 www.ecosia.org##+js(trusted-set-cookie, ECRC, nnoonnnnn)
 www.ecosia.org##+js(trusted-set-local-storage-item, noAi, true)
 
+! Google - Disable AI
+||google.com/search?$doc,uritransform=/^((?!.*[?&]udm=).*)$/$1&udm=14/
+
 startpage.com##+js(trusted-set-cookie, preferences, connect_to_serverEEEdefaultN1Ndate_timeEEEusN1Ndisable_family_filterEEEmoderateN1Ndisable_open_in_new_windowEEE0N1Nenable_post_methodEEE1N1Nenable_proxy_safety_suggestEEE1N1Nenable_stay_controlEEE0N1Ninstant_answersEEE0N1Nlang_homepageEEEs/device/enN1NlanguageEEEenglishN1Nlanguage_uiEEEenglishN1Nnum_of_resultsEEE10N1Nsearch_results_regionEEEallN1NsuggestionsEEE1N1Ntrending_searchesEEE0N1Nwt_unitEEEfahrenheit)
 
 www.qwant.com##+js(trusted-set-cookie, hc, 0)
@@ -50,6 +53,11 @@ www.britannica.com##+js(trusted-set-cookie, usprivacy, 1YYY)
 ! Reddit
 ! www.reddit.com##+js(trusted-set-cookie, redesign_optout, true)
 ! www.reddit.com##+js(trusted-set-cookie, over18, 1)
+
+! Walmart
+||www.walmart.com/search?$doc,uritransform=/^((?!.*[?&]facet=).*)$/$1&facet=retailer_type%3AWalmart/
+||www.walmart.com/browse/$doc,uritransform=/^((?=.*\?)(?!.*[?&]facet=).*)$/$1&facet=retailer_type%3AWalmart/
+||www.walmart.com/browse/$doc,uritransform=/^([^?]+)$/$1?facet=retailer_type%3AWalmart/
 
 ! Wikipedia
 en.wikipedia.org##+js(trusted-set-cookie, enwikimwclientpreferences, vector-feature-appearance-pinned-clientpref-0%2Cvector-feature-toc-pinned-clientpref-0%2Cskin-theme-clientpref-night%2Cvector-feature-limited-width-clientpref-1%2Cvector-feature-custom-font-size-clientpref-1)

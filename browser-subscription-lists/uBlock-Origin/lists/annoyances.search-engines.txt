@@ -47,9 +47,6 @@ www.ecosia.org##.related-queries__sidebar
 www.ecosia.org##.main-footer__menu-social, .main-footer-visual__content
 
 !! Google !!
-! --- Network / URL Transformation ---
-! aglint-disable-next-line
-||google.com/search?$addparam=udm=14
 ! --- Navigation, Tabs & Header Elements ---
 google.*##div[role="navigation"] div[role="list"] > div[role="listitem"]:has(a[href^="/search"][href*="&udm=50"])
 www.google.com##:matches-path(/search)div[role="navigation"] div[role="listitem"]:has(span:has-text(AI Mode))

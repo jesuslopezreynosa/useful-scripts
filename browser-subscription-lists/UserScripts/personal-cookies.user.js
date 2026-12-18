@@ -9,8 +9,8 @@
 // @match        *://*.reddit.com/*
 // @match        *://*.startpage.com/*
 // @match        *://*.wikipedia.org/*
-// @grant        none
 // @run-at       document-start
+// @grant        none
 // ==/UserScript==
 
 (function () {
