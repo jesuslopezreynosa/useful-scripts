@@ -453,9 +453,18 @@ www.homedepot.com###footer-static
 www.ikea.com##.hnf-floating-container
 www.lowes.com##.sms-modal-content
 www.monoprice.com##.side-adsense
+www.walmart.com##.relative:has(>[data-testid='w-plus-banner-container'])
 www.walmart.com##div a[href*="?utm_campaign"]
 www.walmart.com##div[data-testid='sp-homepage-multiitemtag']
 www.walmart.com##div[data-testid='sp-homepage-videocarousel']
+www.walmart.com##div>:has(>[data-dca-ctx='itemCarousel']:has([data-dca-ctx='productCarousel']))
+www.walmart.com##div>:has(>section[data-dca-ctx='itemRelatedShelves'])
+www.walmart.com##footer section:has([data-dca-ctx='feedback'])
+www.walmart.com##section[data-dca-ctx='addonServicesRedesign']
+www.walmart.com##section[data-dca-ctx='giftCard']
+www.walmart.com##section[data-dca-ctx='itemPageBadgeModule']
+www.walmart.com##section[data-dca-ctx='oneCreditCardBanner']
+www.walmart.com##section[data-dca-ctx='paymentPlans']
 www.waterdropfilter.com###wd-cookie-consent-popup
 
 ! Vehicle Blogs / Search Engines / Sales
