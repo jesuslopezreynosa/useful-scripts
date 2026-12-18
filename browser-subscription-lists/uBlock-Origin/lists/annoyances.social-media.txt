@@ -20,34 +20,51 @@ www.linkedin.com##nav li:has(div.premium-upsell-link)
 www.linkedin.com##section:has([data-testid='toasts-title'])
 
 ! Reddit
-reddit.com##:matches-path(/r/apple).thing:has(.linkflairlabel[title*='Promo'])
-reddit.com##:matches-path(/r/linux).thing:has(.linkflairlabel[title*='Privacy'])
+! --- Promos, signup nags, SEO & read-next chrome ---
 reddit.com##.commentsignupbar.infobar
-reddit.com##.content .thing.promoted
-reddit.com##.fixed.active
-reddit.com##.link:has(div.entry:has(p.tagline:has(.stickied-tagline)))
-reddit.com##.linklisting.sitetable::before
-reddit.com##.listingsignupbar
-reddit.com##.listingsignupbar.infobar
-reddit.com##.nd\:visible.hidden.community-highlight-carousel
+reddit.com##.listingsignupbar, .listingsignupbar.infobar
 reddit.com##.premium-banner-outer
-reddit.com##.seo-comments
-reddit.com##.seo-comments-recommendations.spacer
-reddit.com##.thing:has(.linkflairlabel[title*='Clickbait'])
-reddit.com##.thing:has(.linkflairlabel[title="Locked"])
-reddit.com###right-sidebar-container
-reddit.com###sr-header-area
-reddit.com##div.grid-container div.left-sidebar
-reddit.com##div.locked:has(a.moderator)
+reddit.com##.seo-comments, .seo-comments-recommendations.spacer
 reddit.com##div.read-next-container
+reddit.com##shreddit-ad-post
+reddit.com##faceplate-tracker[noun=" promocode"], faceplate-tracker[noun*="promo"]
+! --- Rail / post-detail modules (verify exact slots per layout) ---
 reddit.com##div.right-sidebar pdp-right-rail
-reddit.com##div.side div.spacer:has(div.morelink)
-reddit.com##div.side div.spacer:has(div.shortlink)
-reddit.com##div.side div.spacer:has(li.message-button)
-reddit.com##div.stickied
-reddit.com##div.thing[data-score="0"], div.thing[data-score|="-"]
-reddit.com##header nav div.justify-end
-reddit.com##ul>:has(.buygold)
+reddit.com##.nd\:visible.hidden.community-highlight-carousel
+! --- Flair / stickied / locked filters (Shreddit light-DOM equivalents) ---
+reddit.com##:matches-path(/^\/r\/apple\/?/) shreddit-post:has([slot="flair"] :has-text(/promo/i))
+reddit.com##:matches-path(/^\/r\/linux\/?/) shreddit-post:has([slot="flair"] :has-text(/privacy/i))
+reddit.com##shreddit-post:has([slot="flair"] :has-text(/clickbait/i))
+reddit.com##shreddit-post:has([slot="flair"] :has-text(/^locked$/i))
+reddit.com##shreddit-post[post-type="sticky"], shreddit-post[stickied]
+old.reddit.com##:matches-path(/r/apple).thing:has(.linkflairlabel[title*='Promo'])
+old.reddit.com##:matches-path(/r/linux).thing:has(.linkflairlabel[title*='Privacy'])
+old.reddit.com##.linklisting.sitetable::before
+old.reddit.com##.thing:has(.linkflairlabel[title*='Clickbait'])
+old.reddit.com##.thing:has(.linkflairlabel[title="Locked"])
+old.reddit.com###sr-header-area
+old.reddit.com##div.side div.spacer:has(div.morelink)
+old.reddit.com##div.side div.spacer:has(div.shortlink)
+old.reddit.com##div.side div.spacer:has(li.message-button)
+! reddit.com##.commentsignupbar.infobar
+! reddit.com##.content .thing.promoted
+! reddit.com##.fixed.active
+! reddit.com##.link:has(div.entry:has(p.tagline:has(.stickied-tagline)))
+! reddit.com##.listingsignupbar
+! reddit.com##.listingsignupbar.infobar
+! reddit.com##.nd\:visible.hidden.community-highlight-carousel
+! reddit.com##.premium-banner-outer
+! reddit.com##.seo-comments
+! reddit.com##.seo-comments-recommendations.spacer
+! reddit.com###right-sidebar-container
+! reddit.com##div.grid-container div.left-sidebar
+! reddit.com##div.locked:has(a.moderator)
+! reddit.com##div.read-next-container
+! reddit.com##div.right-sidebar pdp-right-rail
+! reddit.com##div.stickied
+! reddit.com##div.thing[data-score="0"], div.thing[data-score|="-"]
+! reddit.com##header nav div.justify-end
+! reddit.com##ul>:has(.buygold)
 
 ! Sniffies
 sniffies.com##app-advertising-zone-map

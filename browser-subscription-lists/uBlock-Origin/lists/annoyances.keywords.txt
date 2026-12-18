@@ -2,54 +2,53 @@
 ! Expires: 1 day
 
 ! Reddit
-reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="/age_" i]
-reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_age_" i]
-reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_age/" i]
-reddit.com##:matches-path(/r/linux) shreddit-post[post-title*="age" i]
-reddit.com##:matches-path(/r/linux) shreddit-post [slot="text-body"]:has-text(/\bage\b/i)
-reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="/bill_" i]
-reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_bill_" i]
-reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_bill/" i]
-reddit.com##:matches-path(/r/linux) shreddit-post[post-title*="bill" i]
-reddit.com##:matches-path(/r/linux) shreddit-post [slot="text-body"]:has-text(/\bbill\b/i)
-reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="/california_" i]
-reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_california_" i]
-reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_california/" i]
-reddit.com##:matches-path(/r/linux) shreddit-post[post-title*="california" i]
-reddit.com##:matches-path(/r/linux) shreddit-post [slot="text-body"]:has-text(/\bcalifornia\b/i)
-reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="/law_" i]
-reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_law_" i]
-reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_law/" i]
-reddit.com##:matches-path(/r/linux) shreddit-post[post-title*="law" i]
-reddit.com##:matches-path(/r/linux) shreddit-post [slot="text-body"]:has-text(/\blaw\b/i)
-reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="/lunduke_" i]
-reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_lunduke_" i]
-reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_lunduke/" i]
-reddit.com##:matches-path(/r/linux) shreddit-post[post-title*="lunduke" i]
-reddit.com##:matches-path(/r/linux) shreddit-post [slot="text-body"]:has-text(/\blunduke\b/i)
-reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="/rms_" i]
-reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_rms_" i]
-reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_rms/" i]
-reddit.com##:matches-path(/r/linux) shreddit-post[post-title*="rms" i]
-reddit.com##:matches-path(/r/linux) shreddit-post [slot="text-body"]:has-text(/\brms\b/i)
-reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="/stallman_" i]
-reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_stallman_" i]
-reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_stallman/" i]
-reddit.com##:matches-path(/r/linux) shreddit-post[post-title*="stallman" i]
-reddit.com##:matches-path(/r/linux) shreddit-post [slot="text-body"]:has-text(/\bstallman\b/i)
-reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="/verification_" i]
-reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_verification_" i]
-reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_verification/" i]
-reddit.com##:matches-path(/r/linux) shreddit-post[post-title*="verification" i]
-reddit.com##:matches-path(/r/linux) shreddit-post [slot="text-body"]:has-text(/\bverification\b/i)
-! reddit.com##:matches-path(/r/linux)div.thing:has([data-permalink*='/age_'], [data-permalink*='_age_'], [data-permalink*='_age/'])
-! reddit.com##:matches-path(/r/linux)div.thing:has([data-permalink*='/bill_'], [data-permalink*='_bill_'], [data-permalink*='_bill/'])
-! reddit.com##:matches-path(/r/linux)div.thing:has([data-permalink*='/california_'], [data-permalink*='_california_'], [data-permalink*='_california/'])
-! reddit.com##:matches-path(/r/linux)div.thing:has([data-permalink*='/law_'], [data-permalink*='_law_'], [data-permalink*='_law/'])
-! reddit.com##:matches-path(/r/linux)div.thing:has([data-permalink*='/lunduke_'], [data-permalink*='_lunduke_'], [data-permalink*='_lunduke/'])
-! reddit.com##:matches-path(/r/linux)div.thing:has([data-permalink*='/rms_'], [data-permalink*='_rms_'], [data-permalink*='_rms/'])
-! reddit.com##:matches-path(/r/linux)div.thing:has([data-permalink*='/stallman_'], [data-permalink*='_stallman_'], [data-permalink*='_stallman/'])
-! reddit.com##:matches-path(/r/linux)div.thing:has([data-permalink*='/verification_'], [data-permalink*='_verification_'], [data-permalink*='_verification/'])
+! --- Consolidated /r/linux keyword & permalink filters ---
+reddit.com##:matches-path(/^\/r\/linux\/?/) shreddit-post[permalink*="/age_" i], :matches-path(/^\/r\/linux\/?/) shreddit-post[permalink*="_age_" i], :matches-path(/^\/r\/linux\/?/) shreddit-post[permalink*="_age/" i], :matches-path(/^\/r\/linux\/?/) shreddit-post[post-title*="age" i], :matches-path(/^\/r\/linux\/?/) shreddit-post [slot="text-body"]:has-text(/\bage\b/i)
+reddit.com##:matches-path(/^\/r\/linux\/?/) shreddit-post:matches-attr(permalink="/(?:\/|_)(?:age|bill|california|law|lunduke|rms|stallman|verification)(?:\/|_)/i")
+reddit.com##:matches-path(/^\/r\/linux\/?/) shreddit-post:matches-attr(post-title="/\b(?:age|bill|california|law|lunduke|rms|stallman|verification)\b/i")
+reddit.com##:matches-path(/^\/r\/linux\/?/) shreddit-post [slot="text-body"]:has-text(/\b(?:age|bill|california|law|lunduke|rms|stallman|verification)\b/i)
+reddit.com##:matches-path(/^\/r\/linux\/?/) shreddit-post:matches-attr(post-title="/\b(?:age|bill|california|law|lunduke|rms|stallman|verification)\b/i")
+reddit.com##:matches-path(/^\/r\/linux\/?/) shreddit-post [slot="text-body"]:has-text(/\b(?:age|bill|california|law|lunduke|rms|stallman|verification)\b/i)
+! reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="/age_" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_age_" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_age/" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post[post-title*="age" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post [slot="text-body"]:has-text(/\bage\b/i)
+! reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="/bill_" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_bill_" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_bill/" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post[post-title*="bill" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post [slot="text-body"]:has-text(/\bbill\b/i)
+! reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="/california_" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_california_" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_california/" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post[post-title*="california" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post [slot="text-body"]:has-text(/\bcalifornia\b/i)
+! reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="/law_" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_law_" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_law/" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post[post-title*="law" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post [slot="text-body"]:has-text(/\blaw\b/i)
+! reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="/lunduke_" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_lunduke_" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_lunduke/" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post[post-title*="lunduke" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post [slot="text-body"]:has-text(/\blunduke\b/i)
+! reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="/rms_" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_rms_" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_rms/" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post[post-title*="rms" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post [slot="text-body"]:has-text(/\brms\b/i)
+! reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="/stallman_" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_stallman_" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_stallman/" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post[post-title*="stallman" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post [slot="text-body"]:has-text(/\bstallman\b/i)
+! reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="/verification_" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_verification_" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post[permalink*="_verification/" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post[post-title*="verification" i]
+! reddit.com##:matches-path(/r/linux) shreddit-post [slot="text-body"]:has-text(/\bverification\b/i)
 
 ! Blogs - Tech
 9to5mac.com##div.river__posts:has(article a[href*='trump'],a[href*='elon'],a[href*='spacex'],a[href*='tariff'],a[href*='/daily-'])
